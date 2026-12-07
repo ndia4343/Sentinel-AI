@@ -37,25 +37,30 @@ The underlying machine learning engine was trained and serialized using standard
 * **Safety Automation:** Hardware-style Emergency Stop and Manual Override toggles that halt simulation streams immediately.
 
 ---
+## Where, Why & How SENTINEL_AI Works
 
-## 🏭 Where & Why Clients Implement SENTINEL_AI
+### Where It Can Be Implemented
+* **Government & Public Utilities:** Power distribution grids, water supply pumps, and municipal infrastructure (similar to operations at **DEWA**, **K-Electric**, or municipal water boards) to detect transformer overheating and pump wear before outages affect citizens.
+* **Factories & Continuous Production:** High-output manufacturing, cement, automotive, and FMCG plants (operations like **Nestlé**, **Unilever**, **Lucky Cement**, or **Toyota** assembly lines) where one stalled motor, press, or CNC machine halts an entire shift.
+* **Hospitals, Data Centers & Cold Storage:** Critical cooling, backup generators, and medical imaging equipment (facilities like **Aga Khan University Hospital** or commercial cold-chain hubs) that run 24/7 and cannot afford sudden thermal or power failure.
 
-Unplanned equipment failure costs manufacturing and utility teams thousands of dollars per hour. SENTINEL_AI monitors live machine telemetry (temperature, rotational speed, torque, and tool wear) to flag failure risks before a breakdown stops production.
+*(Organizations named above are illustrative industry use-case examples only and do not imply affiliation or endorsement.)*
 
-* **CNC Machining & Metal Fabrication:** Tracks spindle torque strain and progressive tool wear so operators swap inserts during planned breaks instead of scrapping parts mid-run.
-* **Automotive & Heavy Assembly Lines:** Detects abnormal vibration, load drift, and motor overheating across presses, robotics, and conveyors to prevent line-wide stoppages.
-* **Packaging, Bottling & Continuous Processing:** Monitors high-speed drive motors and thermal dissipation on 24/7 lines where a single jam backs up the entire shift.
-* **Energy, HVAC & Pump Stations:** Gives facility and utility teams early warning on bearing wear and thermal overload across compressors, turbines, and industrial chillers.
+### Why Organizations Use It
+* **Avoid Costly Shutdowns:** Emergency repairs and unplanned line stoppages cost 3 to 5 times more than replacing a worn part during a scheduled maintenance window.
+* **Catch Problems Early:** Instead of waiting for a breakdown, supervisors see a live risk score alongside the exact root cause (overheating, heavy torque load, or part wear) in advance.
+* **Keep Operators in Control:** Built-in Emergency Stop and Manual Override controls let floor staff intervene immediately whenever risk spikes.
 
-## ⚙️ How It Works (From Demo to Live Floor)
-
-1. **Real-Time Telemetry Scoring:** Incoming sensor readings are normalized and scored in sub-seconds to calculate live failure probability and isolate the exact root cause (*Tool Wear Exhaustion*, *High Torque Strain*, or *Thermal Dissipation Failure*).
-2. **Operator-Safe Controls:** Plant supervisors get instant visual alerts alongside hardware-style Emergency Stop and Manual Override controls for immediate intervention.
-3. **Custom Plant Integration by Zavian Labs:** While this public build includes an interactive simulation mode for evaluation, **Zavian Labs** custom-deploys SENTINEL_AI directly onto your facility's live **MQTT / OPC-UA sensor streams, SCADA/PLC historians, or ERP maintenance ticketing workflows** (email, Slack, or CMMS alerts).
+### How We Set It Up for Your Organization
+1. **Test on Your Existing Logs First:** You do not need to buy new sensors on day one. We run a pilot using the maintenance records, meter readings, or Excel/CSV logs your team already collects.
+2. **Connect to Live Operations:** Once proven, **Zavian Labs** connects the dashboard to your existing control room, sensors, or maintenance ticketing workflow.
+3. **Instant Team Alerts:** Supervisors receive clear warnings on screen, email, or WhatsApp before a failure halts operations.
 
 ---
 
-**Custom Deployment & Industrial AI Inquiries:** [Zavian Labs](https://zavianlabs.com) · `contact@zavianlabs.com`
+**For Government Pilots, Industrial Demos & Custom Deployment:**  
+**Zavian Labs** — https://zavianlabs.com · `contact@zavianlabs.com`
+
 
 ---
 
