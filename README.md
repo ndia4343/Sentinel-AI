@@ -38,6 +38,27 @@ The underlying machine learning engine was trained and serialized using standard
 
 ---
 
+## 🏭 Where & Why Clients Implement SENTINEL_AI
+
+Unplanned equipment failure costs manufacturing and utility teams thousands of dollars per hour. SENTINEL_AI monitors live machine telemetry (temperature, rotational speed, torque, and tool wear) to flag failure risks before a breakdown stops production.
+
+* **CNC Machining & Metal Fabrication:** Tracks spindle torque strain and progressive tool wear so operators swap inserts during planned breaks instead of scrapping parts mid-run.
+* **Automotive & Heavy Assembly Lines:** Detects abnormal vibration, load drift, and motor overheating across presses, robotics, and conveyors to prevent line-wide stoppages.
+* **Packaging, Bottling & Continuous Processing:** Monitors high-speed drive motors and thermal dissipation on 24/7 lines where a single jam backs up the entire shift.
+* **Energy, HVAC & Pump Stations:** Gives facility and utility teams early warning on bearing wear and thermal overload across compressors, turbines, and industrial chillers.
+
+## ⚙️ How It Works (From Demo to Live Floor)
+
+1. **Real-Time Telemetry Scoring:** Incoming sensor readings are normalized and scored in sub-seconds to calculate live failure probability and isolate the exact root cause (*Tool Wear Exhaustion*, *High Torque Strain*, or *Thermal Dissipation Failure*).
+2. **Operator-Safe Controls:** Plant supervisors get instant visual alerts alongside hardware-style Emergency Stop and Manual Override controls for immediate intervention.
+3. **Custom Plant Integration by Zavian Labs:** While this public build includes an interactive simulation mode for evaluation, **Zavian Labs** custom-deploys SENTINEL_AI directly onto your facility's live **MQTT / OPC-UA sensor streams, SCADA/PLC historians, or ERP maintenance ticketing workflows** (email, Slack, or CMMS alerts).
+
+---
+
+**Custom Deployment & Industrial AI Inquiries:** [Zavian Labs](https://zavianlabs.com) · `contact@zavianlabs.com`
+
+---
+
 ## 📂 Repository Structure
 ```text
 Sentinel-AI/
